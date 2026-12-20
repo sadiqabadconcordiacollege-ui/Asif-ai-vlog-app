@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Pakistan AI Saathi</string>
+    <string name="brand_title">PAKISTAN AI SAATHI</string>
+    <string name="brand_tagline">Your Personal AI Assistant — Offline + Online</string>
+    <string name="brand_developer">Developer: ASIF RAZA INDHER</string>
+    <string name="cd_app_logo">Pakistan AI Saathi crescent and compass emblem</string>
+    <string name="cd_hero_banner">Northern Pakistan emerald valley at sunrise behind a minimalist stone arch</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_generation">Stop generating</string>
+    <string name="cd_new_chat">Start new chat</string>
+    <string name="cd_chat_history">Open chat history</string>
+    <string name="cd_copy_text">Copy text</string>
+    <string name="cd_share_text">Share text</string>
+    <string name="cd_save_note">Save to notebook</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

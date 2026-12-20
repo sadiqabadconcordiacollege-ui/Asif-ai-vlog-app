@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan AI Saathi",
+  "description": "Your personal AI assistant — Offline + Online. Real on-device LiteRT-LM AI, Gemini online AI, offline Quran, library, PDF reader, calculators, farming guides, ledger, dictionary & notebook by Asif Raza Indher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
